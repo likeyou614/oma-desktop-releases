@@ -1,0 +1,10 @@
+{
+  "version": "0.1.1",
+  "urls": [
+    "https://gh-proxy.com/https://github.com/likeyou614/oma-desktop-releases/releases/download/v0.1.1/omp-0.1.1-x64.exe",
+    "https://github.com/likeyou614/oma-desktop-releases/releases/download/v0.1.1/omp-0.1.1-x64.exe",
+    "https://ghproxy.net/https://github.com/likeyou614/oma-desktop-releases/releases/download/v0.1.1/omp-0.1.1-x64.exe"
+  ],
+  "sha256": "c83d5c876622746413dc7c12a6c56c910b956d1fd8ede42877c68e367705dd74",
+  "notes": "新增应用内自动更新（检查更新 / 下载 / 校验后安装，国内镜像加速）\n设置页重新分为 6 组，入口一个不少\n修复 Hana 风格流式过程重复显示\n修复语音对话字幕被毛玻璃遮挡"
+}
